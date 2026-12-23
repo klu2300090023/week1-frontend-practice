@@ -3,3 +3,8 @@
 - Installed VS Code, Node.js LTS, and Git.
 - Configured PowerShell execution policy for npm.
 - Set Git identity and started `week1-frontend-practice`.
+
+## Day 2 — Product Card (HTML & CSS)
+- Built a minimal product card in `index.html` (`<div class="card">`, `<img>`, `<h2>`, `<p>`, `<button>`).
+- Styled it in `style.css` using Flexbox on `body` to center the card, `padding` for spacing, and `width: 100%` on the image so it fits inside.
+- Previewed in the browser and verified layout, colors, and button styling.
